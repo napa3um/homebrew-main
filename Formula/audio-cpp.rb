@@ -1,7 +1,7 @@
 class AudioCpp < Formula
   desc "C++ audio inference engine powered by ggml"
   homepage "https://github.com/0xShug0/audio.cpp"
-  url "https://github.com/0xShug0/audio.cpp/archive/refs/tags/v0.9.4.tar.gz"
+  url "https://github.com/0xShug0/audio.cpp/archive/refs/tags/v0.9.6.tar.gz"
   license "Apache-2.0"
 
   depends_on "cmake" => :build
@@ -28,8 +28,8 @@ class AudioCpp < Formula
                 endif()
               CMAKE
     inreplace "app/server/runtime.cpp",
-              'default_models_root_ = (binary_directory / "models").lexically_normal();',
-              "default_models_root_ = std::filesystem::path(\"#{var}/audio-cpp/models\").lexically_normal();"
+              'config_.models_root.value_or(binary_directory / "models")',
+              "config_.models_root.value_or(std::filesystem::path(\"#{var}/audio-cpp/models\"))"
     args = std_cmake_args + %W[
       -DAUDIOCPP_DEPLOYMENT_BUILD=ON
       -DAUDIOCPP_BUILD_NATIVE_MODEL_MANAGER=ON
