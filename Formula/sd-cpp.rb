@@ -1,9 +1,9 @@
 class SdCpp < Formula
   desc "Stable Diffusion in pure C/C++ (llama.cpp-style, GGML backend)"
   homepage "https://github.com/leejet/stable-diffusion.cpp"
-  version "master-1106-532d2c1"
+  version "master-1154-3d0df00"
   # arm64 (Apple Silicon) only; releases are not notarized, Quarantine is stripped below
-  url "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1106-532d2c1/sd-master-532d2c1-bin-Darwin-macOS-26.7.2-arm64.zip"
+  url "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1154-3d0df00/sd-master-3d0df00-bin-Darwin-macOS-26.7.2-arm64.zip"
   license "MIT"
 
   def caveats
