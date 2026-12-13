@@ -3,7 +3,7 @@ class SdCpp < Formula
   homepage "https://github.com/leejet/stable-diffusion.cpp"
   version "master-1242-627d257"
   # arm64 (Apple Silicon) only; releases are not notarized, Quarantine is stripped below
-  url "ttps://github.com/leejet/stable-diffusion.cpp/releases/download/master-1242-627d257/sd-master-627d257-bin-Darwin-macOS-26.7.3-arm64.zip"
+  url "https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1242-627d257/sd-master-627d257-bin-Darwin-macOS-26.7.3-arm64.zip"
   license "MIT"
 
   def caveats
